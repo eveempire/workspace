@@ -82,3 +82,9 @@ Skills define _how_ tools work. This file is for _your_ specifics — the stuff 
 ---
 
 _Add device-specific notes, SSH aliases, voice preferences, etc. below this line._
+
+## Backup Locations (April 2026)
+
+1. **GitHub** — https://github.com/eveempire/workspace
+2. **Master Claw Backup** — ~/Desktop/Judas-Restore_Point/
+3. **USB Drive** — /Volumes/USB321FD/Master Claw Backup/
