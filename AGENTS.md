@@ -221,3 +221,33 @@ This workspace was updated on March 31, 2026:
 - Created `MEMORY.md` with long-term memory
 - Populated `TOOLS.md` with 48 available skills
 - IDENTITY.md still pending bootstrap completion
+
+---
+
+## 💾 Backup Protocol
+
+**Backup Locations:**
+1. **GitHub** — https://github.com/eveempire/workspace
+2. **Master Claw Backup** — `~/Desktop/Judas-Restore_Point/`
+3. **USB Drive** — `/Volumes/USB321FD/Master Claw Backup/`
+
+**What to Backup:**
+- All workspace files (`MEMORY.md`, `AGENTS.md`, `SOUL.md`, `TOOLS.md`, etc.)
+- Daily memory logs (`memory/YYYY-MM-DD.md`)
+- Cron states (`cron-states/`)
+- Projects on Desktop (see below)
+
+**Project Locations (Desktop):**
+- `~/Desktop/AR-Wraps/`
+- `~/Desktop/WallVision/`
+- `~/Desktop/Balcony Solar/`
+- `~/Desktop/Identify/`
+- `~/Desktop/NFC-AR/`
+- `~/Desktop/QR-Stealth/`
+- `~/Desktop/Scout/`
+- `~/Desktop/Lora/`
+- `~/Desktop/Research/`
+- `~/Desktop/VividSign/`
+- `~/Desktop/3D-Wireless-Power/`
+
+When backing up, include both workspace files AND these Desktop project folders.
